@@ -1,0 +1,7 @@
+/.github export-ignore
+/.gitignore export-ignore
+/.gitattributes export-ignore
+/docs export-ignore
+/shaders export-ignore
+/README.md export-ignore
+/README.zh-CN.md export-ignore
